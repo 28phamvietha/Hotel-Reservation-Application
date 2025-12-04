@@ -1,0 +1,20 @@
+body {
+    font-family: "Godwit",-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+    color:black;
+    background-color:rgb(237, 247, 243);
+    margin:0;
+    padding:0;
+  }
+
+::-webkit-scrollbar {
+    height: 10px; /* Độ cao của thanh cuộn ngang */
+}
+
+/* Tùy chỉnh thanh cuộn kéo ngang */
+::-webkit-scrollbar-thumb {
+    background: rgb(47, 151, 236); /* Màu của thanh cuộn */
+    border-radius: 5px; /* Bo tròn các góc của thanh cuộn */
+}
+::-webkit-scrollbar-thumb:vertical{
+    background: rgb(185, 185, 185);
+}
